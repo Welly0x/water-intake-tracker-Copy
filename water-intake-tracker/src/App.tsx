@@ -101,12 +101,12 @@ export default function App() {
   const goalReached = intake >= DAILY_GOAL_ML;
 
   return (
-    <main className="min-h-screen w-full bg-[#292929] flex items-center justify-center p-3 sm:p-4">
+    <main className="w-full bg-transparent flex items-start justify-center p-0">
       <section
         aria-label="Water Intake Tracker"
-        className="w-full max-w-[312px] bg-[#292929] border border-[#414141] rounded-[12px] p-4 sm:p-5"
+        className="w-full max-w-[312px] bg-transparent border border-transparent rounded-[12px] p-2.5"
       >
-        <div className="flex items-center justify-between gap-4 mb-5">
+        <div className="flex items-center justify-between gap-3 mb-2">
           <h1 className="text-[14px] font-medium tracking-[0.01em] text-white whitespace-nowrap">
             Water Intake
           </h1>
@@ -126,7 +126,7 @@ export default function App() {
         <CircularWaterProgress intake={intake} goal={DAILY_GOAL_ML} />
 
         <div
-          className="mt-4 mb-5 min-h-[38px] flex flex-col items-center justify-center text-center"
+          className="mt-2 mb-3 min-h-[22px] flex flex-col items-center justify-center text-center"
           aria-live="polite"
         >
           {goalReached ? (
@@ -155,7 +155,7 @@ export default function App() {
               key={amount}
               type="button"
               onClick={() => handleAddWater(amount)}
-              className="min-h-[44px] px-1.5 sm:px-2 rounded-[8px] border border-[#414141] bg-[#292929] text-[12px] sm:text-[13px] font-medium text-white tabular-nums hover:bg-[#333333] hover:border-[#575757] active:scale-[0.98] transition-all duration-150 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#7cb8e8] whitespace-nowrap shrink-0 cursor-pointer"
+              className="min-h-[36px] px-1 sm:px-1.5 rounded-[8px] border border-[#414141] bg-[#292929] text-[12px] sm:text-[13px] font-medium text-white tabular-nums hover:bg-[#333333] hover:border-[#575757] active:scale-[0.98] transition-all duration-150 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#7cb8e8] whitespace-nowrap shrink-0 cursor-pointer"
             >
               +{amount} ml
             </button>
