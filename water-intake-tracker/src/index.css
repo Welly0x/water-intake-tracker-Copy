@@ -15,8 +15,8 @@
   html,
   body,
   #root {
-    background: transparent !important;
-    background-color: transparent !important;
+    background: #191919 !important;
+    background-color: #191919 !important;
     color: #ffffff;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
