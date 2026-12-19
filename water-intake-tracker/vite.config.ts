@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/water-intake-tracker-Copy/',
     plugins: [
       react(),
       tailwindcss(),
