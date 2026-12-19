@@ -3,8 +3,8 @@ interface CircularWaterProgressProps {
   goal: number;
 }
 
-const SIZE = 188;
-const STROKE_WIDTH = 10;
+const SIZE = 136;
+const STROKE_WIDTH = 8;
 const RADIUS = (SIZE - STROKE_WIDTH) / 2;
 const CIRCUMFERENCE = 2 * Math.PI * RADIUS;
 
@@ -57,11 +57,11 @@ export function CircularWaterProgress({
       </svg>
 
       <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4">
-        <span className="text-[28px] font-semibold leading-none tracking-[-0.02em] text-white tabular-nums">
+        <span className="text-[24px] font-semibold leading-none tracking-[-0.02em] text-white tabular-nums">
           {intake}
-          <span className="text-[16px] font-medium text-[#e0e0e0] ml-1">ml</span>
+          <span className="text-[14px] font-medium text-[#e0e0e0] ml-1">ml</span>
         </span>
-        <span className="mt-2 text-[13px] font-normal text-[#a3a3a3] tabular-nums">
+        <span className="mt-1.5 text-[12px] font-normal text-[#a3a3a3] tabular-nums">
           / {goal} ml
         </span>
       </div>
