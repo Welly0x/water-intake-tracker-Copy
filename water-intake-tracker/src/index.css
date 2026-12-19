@@ -13,8 +13,9 @@
 
 @layer base {
   html,
-  body {
-    background-color: #292929;
+  body,
+  #root {
+    background-color: transparent;
     color: #ffffff;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
