@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-notion-bg: #292929;
+  --color-notion-hover: #333333;
+  --color-notion-border: #414141;
+  --color-notion-border-hover: #575757;
+  --color-notion-track: #383838;
+  --color-notion-muted: #a3a3a3;
+  --color-water: #7cb8e8;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #292929;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.progress-ring-stroke {
+  transition: stroke-dashoffset 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-ring-stroke {
+    transition: none;
+  }
+}
